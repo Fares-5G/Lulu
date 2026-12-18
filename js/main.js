@@ -304,9 +304,14 @@
         "تفاصيل الفكرة:",
         message
       ].join("\n");
-      const contactEmail = document.documentElement.dataset.contactEmail || "";\n      const note = $("#form-note");\n      if (!contactEmail) { if (note) note.textContent = "أضف بريد التواصل في index.html لتفعيل إرسال الرسائل."; return; }\n      const url = "mailto:" + contactEmail + "?subject=" +
+      const contactEmail = document.documentElement.dataset.contactEmail || "";
+      if (!contactEmail) {
+        const note = $("#form-note");
+        if (note) note.textContent = "أضف بريد التواصل في index.html لتفعيل إرسال الرسائل.";
+        return;
+      }
+      const url = "mailto:" + contactEmail + "?subject=" +
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      const note = $("#form-note");
       if (note) note.textContent = "تم تجهيز الرسالة. راجع التفاصيل واضغط إرسال من تطبيق البريد لإتمام التواصل.";
       window.location.href = url;
     });
