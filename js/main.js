@@ -304,7 +304,7 @@
         "تفاصيل الفكرة:",
         message
       ].join("\n");
-      const url = "mailto:fareskhamesfa5@gmail.com?subject=" +
+      const contactEmail = document.documentElement.dataset.contactEmail || "";\n      const note = $("#form-note");\n      if (!contactEmail) { if (note) note.textContent = "أضف بريد التواصل في index.html لتفعيل إرسال الرسائل."; return; }\n      const url = "mailto:" + contactEmail + "?subject=" +
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       const note = $("#form-note");
       if (note) note.textContent = "تم تجهيز الرسالة. راجع التفاصيل واضغط إرسال من تطبيق البريد لإتمام التواصل.";
