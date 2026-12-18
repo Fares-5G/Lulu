@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Lulu",
+  "short_name": "Lulu",
+  "description": "Lulu — مساحة رقمية للأفكار والتجارب",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17121A",
+  "theme_color": "#CB6CE6",
+  "icons": [
+    {
+      "src": "assets/lulu-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
