@@ -305,6 +305,7 @@
         message
       ].join("\n");
       const contactEmail = document.documentElement.dataset.contactEmail || "";
+      const note = $("#form-note");
       if (!contactEmail) {
         const note = $("#form-note");
         if (note) note.textContent = "أضف بريد التواصل في index.html لتفعيل إرسال الرسائل.";
