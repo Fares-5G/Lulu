@@ -24,7 +24,7 @@
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", () => {
       navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(error => {
-        console.warn("Laila offline support could not be enabled:", error);
+        console.warn("Lulu offline support could not be enabled:", error);
       });
     });
   }
@@ -98,14 +98,14 @@
   };
 
   let savedTheme = "dark";
-  try { savedTheme = localStorage.getItem("laila-theme") || "dark"; } catch (_) {}
+  try { savedTheme = localStorage.getItem("lulu-theme") || "dark"; } catch (_) {}
   applyTheme(savedTheme);
 
   if (themeButton) {
     themeButton.addEventListener("click", () => {
       const next = document.body.classList.contains("theme-light") ? "dark" : "light";
       applyTheme(next);
-      try { localStorage.setItem("laila-theme", next); } catch (_) {}
+      try { localStorage.setItem("lulu-theme", next); } catch (_) {}
     });
   }
 
