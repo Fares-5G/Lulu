@@ -12,9 +12,9 @@
   "theme_color": "#CB6CE6",
   "icons": [
     {
-      "src": "assets/lulu-logo.png",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "assets/lulu-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     }
   ]
