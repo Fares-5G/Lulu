@@ -129,7 +129,7 @@ body.theme-light{
 
 
 .process{position:relative;isolation:isolate;overflow:hidden}
-.process:before{content:"";position:absolute;z-index:-1;inset:0 3% 0 auto;width:min(48%,620px);background-image:url("../assets/lulu-logo.png");background-repeat:no-repeat;background-position:center;background-size:auto 100%;opacity:.075;filter:grayscale(1);pointer-events:none}
+.process:before{content:"";position:absolute;z-index:-1;inset:0 3% 0 auto;width:min(48%,620px);background-image:url("../assets/lulu-logo.svg");background-repeat:no-repeat;background-position:center;background-size:auto 100%;opacity:.075;filter:grayscale(1);pointer-events:none}
 .process:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,var(--bg) 5%,transparent 95%);pointer-events:none}
 .coming-soon-mark{position:relative;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(185,237,53,.1),rgba(128,105,232,.12));overflow:hidden}
 .coming-soon-mark:before{content:"";position:absolute;inset:12px;border:1px dashed var(--line);pointer-events:none}
