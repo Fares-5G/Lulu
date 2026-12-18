@@ -16,7 +16,7 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 
-/* Laila — refreshed light theme */
+/* Lulu — refreshed light theme */
 body.theme-light{
   --bg:#F5ECF8;--paper:#ffffff;--ink:#211827;--muted:#70776a;
   --line:#E8DDEB;--dark:#f0f3e9;--dark2:#e8eddf;
