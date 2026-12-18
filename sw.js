@@ -7,7 +7,7 @@ const APP_SHELL = [
   "./manifest.json",
   "./css/styles.css",
   "./js/main.js",
-  "./assets/lulu-logo.png",
+  "./assets/lulu-logo.svg",
   "./assets/pwa-icon.svg",
   "./assets/lulu-profile.jpg"
 ];
